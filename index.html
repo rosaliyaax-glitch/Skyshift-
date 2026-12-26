@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKYSHIFT | Flux Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hud">
+    <div class="brand">SKYSHIFT <span>PRE-ALPHA</span></div>
+    <div class="stats">
+      <div>FLUX CORES <strong id="score">0</strong></div>
+      <div>TIME <strong id="timer">60</strong></div>
+    </div>
+  </div>
+  <div id="message">
+    <h1>FLUX RUN</h1>
+    <p>Collect the glowing Flux Core, then carry it through the scoring gate.</p>
+    <p class="controls">WASD / Arrow keys: move · Space: jump · Shift: sprint · R: restart</p>
+    <button id="startButton">ENTER ARENA</button>
+  </div>
+  <div id="crosshair">+</div>
+  <div id="toast"></div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
